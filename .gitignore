@@ -1,0 +1,28 @@
+# Build output
+x64/
+Debug/
+Release/
+*.obj
+*.ilk
+*.pdb
+*.exe
+*.dll
+*.lib
+*.log
+*.recipe
+*.tlog
+
+# Visual Studio
+.vs/
+*.user
+ipch/
+*.aps
+*.ncb
+*.sdf
+*.suo
+*.sln.docstates
+*.opensdf
+*.vcxproj.user
+
+# Claude Code internal
+.claude/
